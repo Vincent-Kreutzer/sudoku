@@ -89,10 +89,16 @@ function charMovementByResult(result) {
 function charMovementByGameState(gameState) {
   if (gameState.clearCount === gameState.numToHide) {
     showChibiChara("clear");
+    setTimeout(() => {
+      showChibiChara("idle");
+    },3000)
   }
 
   if (gameState === "STATE.GAME_OVER") {
     showChibiChara("gameover");
+    setTimeout(() => {
+      showChibiChara("idle");
+    }, 3000)
   }
 }
 
